@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\malin\\OneDrive - H\u00F6gskolan V\u00E4st\\Webmaster\\Webbprogrammering\\Minjul\\Minjulhelg\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{14FFC973-D019-49A4-82DE-6983714E14E5}|Minjulhelg\\Minjulhelg.csproj|c:\\users\\malin\\onedrive - h\u00F6gskolan v\u00E4st\\webmaster\\webbprogrammering\\minjul\\minjulhelg\\minjulhelg\\models\\identitymodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14FFC973-D019-49A4-82DE-6983714E14E5}|Minjulhelg\\Minjulhelg.csproj|solutionrelative:minjulhelg\\models\\identitymodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14FFC973-D019-49A4-82DE-6983714E14E5}|Minjulhelg\\Minjulhelg.csproj|c:\\users\\malin\\onedrive - h\u00F6gskolan v\u00E4st\\webmaster\\webbprogrammering\\minjul\\minjulhelg\\minjulhelg\\models\\julminne.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14FFC973-D019-49A4-82DE-6983714E14E5}|Minjulhelg\\Minjulhelg.csproj|solutionrelative:minjulhelg\\models\\julminne.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14FFC973-D019-49A4-82DE-6983714E14E5}|Minjulhelg\\Minjulhelg.csproj|c:\\users\\malin\\onedrive - h\u00F6gskolan v\u00E4st\\webmaster\\webbprogrammering\\minjul\\minjulhelg\\minjulhelg\\controllers\\julcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14FFC973-D019-49A4-82DE-6983714E14E5}|Minjulhelg\\Minjulhelg.csproj|solutionrelative:minjulhelg\\controllers\\julcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IdentityModels.cs",
+              "DocumentMoniker": "C:\\Users\\malin\\OneDrive - H\u00F6gskolan V\u00E4st\\Webmaster\\Webbprogrammering\\Minjul\\Minjulhelg\\Minjulhelg\\Models\\IdentityModels.cs",
+              "RelativeDocumentMoniker": "Minjulhelg\\Models\\IdentityModels.cs",
+              "ToolTip": "C:\\Users\\malin\\OneDrive - H\u00F6gskolan V\u00E4st\\Webmaster\\Webbprogrammering\\Minjul\\Minjulhelg\\Minjulhelg\\Models\\IdentityModels.cs",
+              "RelativeToolTip": "Minjulhelg\\Models\\IdentityModels.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAiwBkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T18:11:26.188Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "JulMinne.cs",
+              "DocumentMoniker": "C:\\Users\\malin\\OneDrive - H\u00F6gskolan V\u00E4st\\Webmaster\\Webbprogrammering\\Minjul\\Minjulhelg\\Minjulhelg\\Models\\JulMinne.cs",
+              "RelativeDocumentMoniker": "Minjulhelg\\Models\\JulMinne.cs",
+              "ToolTip": "C:\\Users\\malin\\OneDrive - H\u00F6gskolan V\u00E4st\\Webmaster\\Webbprogrammering\\Minjul\\Minjulhelg\\Minjulhelg\\Models\\JulMinne.cs",
+              "RelativeToolTip": "Minjulhelg\\Models\\JulMinne.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T18:07:27.026Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "JulController.cs",
+              "DocumentMoniker": "C:\\Users\\malin\\OneDrive - H\u00F6gskolan V\u00E4st\\Webmaster\\Webbprogrammering\\Minjul\\Minjulhelg\\Minjulhelg\\Controllers\\JulController.cs",
+              "RelativeDocumentMoniker": "Minjulhelg\\Controllers\\JulController.cs",
+              "ToolTip": "C:\\Users\\malin\\OneDrive - H\u00F6gskolan V\u00E4st\\Webmaster\\Webbprogrammering\\Minjul\\Minjulhelg\\Minjulhelg\\Controllers\\JulController.cs",
+              "RelativeToolTip": "Minjulhelg\\Controllers\\JulController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T18:05:44.178Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
